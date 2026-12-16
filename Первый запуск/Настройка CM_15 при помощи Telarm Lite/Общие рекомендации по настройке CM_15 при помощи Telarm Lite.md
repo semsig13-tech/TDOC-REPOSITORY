@@ -1,3 +1,8 @@
+---
+publish: true
+noteOrder: 1
+---
+
 # Руководство пользователя и дистрибутив ПО Telarm Lite 
 
 [Руководство пользователя Telarm Lite](https://raw.githubusercontent.com/semsig13-tech/TDOC/Files-for-download/Files-for-download/TER_CSdoc_UG_2.pdf)
